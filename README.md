@@ -8,7 +8,7 @@ The website is designed with a clean interface inspired by popular food delivery
 
 ## 🌐 Live Demo
 
-**Live Website:** https://adarshchandra870.github.io/DAS001861---FreshBite---Online-Food-Ordering/
+**Live Website:** https://freshbitein.netlify.app/
 
 **GitHub Repository:**  
 https://github.com/adarshchandra870/DAS001861---FreshBite---Online-Food-Ordering
