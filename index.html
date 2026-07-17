@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Favicon -->
+<link rel="icon" type="image/png" href="https://images.unsplash.com/photo-1556761223-4c4282c73f77?fm=png&fit=crop&w=32&h=32">
+<link rel="shortcut icon" href="https://images.unsplash.com/photo-1556761223-4c4282c73f77?fm=png&fit=crop&w=32&h=32">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshBite India - Order Food Online | Biryani, Pizza, Dosa & More</title>
+<meta name="description" content="Order your favourite food online from FreshBite - biryani, butter chicken, dosa, pizza, burgers and more, delivered fast across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"> FreshBite<span>.in</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#restaurants">Restaurants</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="accountBtn" title="Account"><i class="fa-regular fa-user"></i></button>
+      <button class="icon-btn" id="wishlistBtn" title="Wishlist">
+        <i class="fa-regular fa-heart" id="wishlistIcon"></i>
+        <span class="cart-count" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn cart-btn" id="cartBtn" title="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HOME / HERO ===== -->
+<section id="home" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">Desi cravings, delivered fast</span>
+      <h1>Ghar jaisa khaana, <em>ya phir ghar pe khana</em> — order kijiye.</h1>
+      <p>From sizzling Hyderabadi biryani to a cheesy midnight pizza, FreshBite brings 200+ restaurants across India to your doorstep in under 30 minutes.</p>
+      <form class="hero-search" id="heroSearch">
+        <i class="fa-solid fa-location-dot"></i>
+        <input type="text" id="locationInput" placeholder="Enter your delivery area, e.g. Andheri West, Mumbai" />
+        <button type="submit">Find Food <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+      <div class="hero-stats">
+        <div><strong>200+</strong><span>Restaurants</span></div>
+        <div><strong>4.6★</strong><span>Avg. rating</span></div>
+        <div><strong>28 min</strong><span>Avg. delivery</span></div>
+      </div>
+    </div>
+  <div class="hero-art">
+    <img
+        src="https://images.unsplash.com/photo-1556761223-4c4282c73f77?q=80&w=1965&auto=format&fit=crop"
+        alt="Delicious gourmet meal"
+        class="hero-img-main"
+    >
+
+    <div class="hero-badge">
+        <i class="fa-solid fa-bolt"></i>
+        <div>
+            <strong>Hot &amp; Fresh</strong>
+            <span>Packed with care</span>
+        </div>
+    </div>
+</div>
+<section class="hero">
+    <div class="container">
+        <!-- Hero Content -->
+    </div>
+</section>
+
+<!-- Full-width Offer Strip -->
+<div class="offer-strip">
+    <div class="offer-track">
+        <span>🎉 FLAT 50% OFF up to ₹100 on your first order — code WELCOME50</span>
+        <span>🚴 Free delivery on orders above ₹299</span>
+        <span>🌶️ New: Hyderabadi Biryani Fest, live now</span>
+        <span>💳 Extra 10% off with UPI payments</span>
+
+      
+</div>
+</section>
+
+<!-- ===== CATEGORIES ===== -->
+<section class="categories container" id="categories">
+  <h2 class="section-title">What are you craving?</h2>
+  <div class="cat-grid" id="catGrid"></div>
+</section>
+
+<!-- ===== RESTAURANT LISTING ===== -->
+<section id="restaurants" class="restaurants">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Popular near you</h2>
+      <div class="filters" id="restaurantFilters">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="veg">Pure Veg</button>
+        <button class="filter-chip" data-filter="rating">Rated 4.3+</button>
+        <button class="filter-chip" data-filter="budget">Under ₹300</button>
+      </div>
+    </div>
+    <div class="restaurant-grid" id="restaurantGrid"></div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu" class="menu">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Today's Menu</h2>
+      <div class="filters" id="dietFilters">
+        <button class="filter-chip active" data-diet="all">All</button>
+        <button class="filter-chip" data-diet="veg">🟢 Veg</button>
+        <button class="filter-chip" data-diet="nonveg">🔴 Non-Veg</button>
+        <button class="filter-chip" data-diet="vegan">🌱 Vegan</button>
+      </div>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section id="reviews" class="reviews">
+  <div class="container">
+    <h2 class="section-title">What our customers say</h2>
+    <div class="reviews-grid" id="reviewsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about">
+  <div class="container about-inner">
+    <div class="about-art">
+      <img src="https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?w=700&q=80&auto=format&fit=crop" alt="Traditional Indian thali being served">
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow"> story</span>
+      <h2>Started in a Dehradun kitchen, now feeding half of India.</h2>
+      <p>FreshBite began in 2022 with three home cooks in Dehradun who believed food delivery didn't have to mean soggy parcels and cold curries. Today we partner with 200+ restaurants — from legacy dhabas to new-age cloud kitchens — across 12 Indian cities.</p>
+      <div class="about-stats">
+        <div><strong>12</strong><span>Cities served</span></div>
+        <div><strong>2022</strong><span>Founded</span></div>
+        <div><strong>5 lakh+</strong><span>Happy customers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+  <div class="container contact-inner">
+    <div class="contact-copy">
+      <span class="eyebrow">Get in touch</span>
+      <h2>We'd love to hear from you</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-location-dot"></i> 4th Floor, Rajpur Road,Dehradun 248001</li>
+        <li><i class="fa-solid fa-phone"></i> +91 9999999999</li>
+        <li><i class="fa-solid fa-envelope"></i> support@freshbite.in</li>
+        <li><i class="fa-solid fa-clock"></i> Everyday, 9:00 AM – 12:00 Midnight</li>
+      </ul>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="4" placeholder="Your message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="logo"> FreshBite<span>.in</span></div>
+      <p>India's favourite way to order food online. Made with ❤️ for every kind of hunger.</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="#about">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Partner with us</a>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <a href="#contact">Contact</a>
+      <a href="#">FAQs</a>
+      <a href="#">Refund Policy</a>
+    </div>
+    <div>
+      <h4>Follow us</h4>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 FreshBite India. All rights reserved.</p>
+</footer>
+
+<!-- ===== CART DRAWER ===== -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h3>Your Cart</h3>
+    <button id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-summary" id="cartSummary"></div>
+</aside>
+
+<!-- ===== WISHLIST DRAWER ===== -->
+<aside class="cart-drawer" id="wishlistDrawer">
+  <div class="drawer-head">
+    <h3>Your Wishlist</h3>
+    <button id="closeWishlist"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="wishlistItems"></div>
+</aside>
+
+<!-- ===== CHECKOUT MODAL ===== -->
+<div class="modal-overlay" id="checkoutOverlay">
+  <div class="modal" id="checkoutModal">
+    <button class="modal-close" id="closeCheckout"><i class="fa-solid fa-xmark"></i></button>
+    <div id="checkoutContent"></div>
+  </div>
+</div>
+
+<!-- ===== LOGIN MODAL ===== -->
+<div class="modal-overlay" id="loginOverlay">
+  <div class="modal modal-sm">
+    <button class="modal-close" id="closeLogin"><i class="fa-solid fa-xmark"></i></button>
+    <h3 id="loginTitle">Login to FreshBite</h3>
+    <form id="loginForm">
+      <input type="text" id="loginName" placeholder="Full name" required>
+      <input type="email" id="loginEmail" placeholder="Email address" required>
+      <input type="tel" id="loginPhone" placeholder="Mobile number" required pattern="[0-9]{10}">
+      <button type="submit">Continue</button>
+    </form>
+    <p class="modal-note">Demo login only — no real account is created, matching the task's "simulated login" requirement.</p>
+  </div>
+</div>
+
+<!-- ===== ORDER TRACKING MODAL ===== -->
+<div class="modal-overlay" id="trackingOverlay">
+  <div class="modal modal-sm">
+    <button class="modal-close" id="closeTracking"><i class="fa-solid fa-xmark"></i></button>
+    <h3>Track Your Order</h3>
+    <div id="trackingContent"></div>
+  </div>
+</div>
+
+<!-- ===== ACCOUNT MODAL ===== -->
+<div class="modal-overlay" id="accountOverlay">
+  <div class="modal modal-sm">
+    <button class="modal-close" id="closeAccount"><i class="fa-solid fa-xmark"></i></button>
+    <div id="accountContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
